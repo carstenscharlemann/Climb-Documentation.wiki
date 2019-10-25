@@ -16,6 +16,8 @@ Proposed Agenda:
 - Very quick overview on C-Coding - modules/h files/ dependencies / SW-Design 
 - Connecting MCU to github -> IDE version of branching-pull/pushing-pull requests(?)
 - choose ongoing repos: sandbox/hardwaretest/doku
+- using a UART
+- using OBC - RS485
 
 ## HW-Test and next steps
 - Communication channels (I propose: github + skype)
